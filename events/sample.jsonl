@@ -1,0 +1,12 @@
+# События из задания в порядке поступления. Время — Москва.
+{"type": "lead", "source": "vk", "account": "vk1", "external_id": "42", "occurred_at": "2026-12-20T10:00:00+03:00"}
+{"type": "lead", "source": "vk", "account": "vk1", "external_id": "42", "occurred_at": "2026-12-20T10:00:00+03:00"}
+{"type": "lead", "source": "vk", "account": "vk2", "external_id": "42", "occurred_at": "2026-12-20T10:05:00+03:00"}
+{"type": "lead", "source": "site", "account": "site", "external_id": "F1", "visit_id": "V1", "occurred_at": "2026-12-20T10:10:00+03:00"}
+{"type": "visit", "visit_id": "V1", "utm_source": "yandex", "occurred_at": "2026-12-20T10:07:00+03:00"}
+{"type": "booking", "booking_id": "B1", "lead": {"source": "vk", "account": "vk1", "external_id": "42"}, "house_nights": 2, "occurred_at": "2026-12-20T11:00:00+03:00"}
+{"type": "booking", "booking_id": "B2", "lead": {"source": "vk", "account": "vk2", "external_id": "42"}, "house_nights": 1, "occurred_at": "2026-12-20T11:10:00+03:00"}
+{"type": "payment", "payment_id": "P1", "booking_id": "B1", "amount": 1000000, "occurred_at": "2026-12-20T12:00:00+03:00"}
+{"type": "payment", "payment_id": "P1", "booking_id": "B1", "amount": 1000000, "occurred_at": "2026-12-20T12:00:00+03:00"}
+{"type": "booking_cancelled", "booking_id": "B2", "occurred_at": "2026-12-20T12:30:00+03:00"}
+{"type": "payment", "payment_id": "P2", "booking_id": "B1", "amount": 1500000, "occurred_at": "2026-12-20T16:00:00+03:00"}
